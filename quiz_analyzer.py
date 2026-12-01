@@ -1,0 +1,15 @@
+scores = []
+for i in range (5) :
+    score = int(input(f"Enter Quiz {i + 1} score: "))
+    scores.append(score)
+print("\n===== QUIZ SCORE REPORT =====")
+print("Quiz Scores:", scores)
+print("Number of Quizzes:", len(scores))
+print("Total Score:", sum(scores))
+average = sum(scores)/len(scores)
+print(f"Average Score: {average:.2f}")
+print("Highest Score:", max(scores))
+print("Lowest Score:", min(scores))
+print("Ascending:", sorted(scores))
+print("Descending:", sorted(scores, reverse = True))
+print("Original Scores:", scores)
